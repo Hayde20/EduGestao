@@ -7,7 +7,7 @@ COMO EXECUTAR
 3. Abra http://localhost/phpmyadmin.
 4. Importe banco/banco.sql. 
 5. Confira includes/conexao.php. No XAMPP padrão, usuário root e senha vazia.
-6. Acesse http://localhost/sistema_escolar/instalar.php uma única vez.
+6. Acesse http://localhost/sistema_escolar-main/instalar.php uma única vez.
    O instalador cria a tabela de usuários (se necessário) e o primeiro administrador.
 7. Exclua instalar.php depois da instalação.
 8. Acesse http://localhost/sistema_escolar/login.php.
